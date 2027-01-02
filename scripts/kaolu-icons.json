@@ -1,0 +1,11 @@
+{
+  "colours": {
+    "orchestrator": [46, 46, 46]
+  },
+  "files": {
+    "assets/icone-source.png": "orchestrator square 1024",
+    "electron/icone-mac.png": "orchestrator mac 1024",
+    "icone.ico": "orchestrator ico 16,24,32,48,64,128,256",
+    "public/icone.png": "orchestrator tile 256"
+  }
+}

@@ -80,7 +80,7 @@ PB=/usr/libexec/PlistBuddy
 "$PB" -c "Delete :CFBundleIconName" "$PLIST" 2>/dev/null || true
 
 # Icône : electron/icone-mac.png (1024 px, grille d'Apple : coins arrondis sur un corps de 824 px centré, comme les autres
-# icônes du Dock ; voir scripts/creer-icones.py), convertie par les outils du Mac (sips, iconutil).
+# icônes du Dock ; voir scripts/kaolu-icons.py), convertie par les outils du Mac (sips, iconutil).
 JEU="$(mktemp -d)/orchestrateur.iconset"
 mkdir -p "$JEU"
 for taille in 16 32 128 256 512; do

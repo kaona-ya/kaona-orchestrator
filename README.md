@@ -266,9 +266,10 @@ npm test
 
 ## App icon
 
-`assets/icone-source.png` (1024 px) is the source. `python scripts/creer-icones.py` (Pillow) rebuilds `icone.ico`
+`python scripts/kaolu-icons.py` (Pillow, numpy) draws `assets/icone-source.png` (1024 px, edge to edge), `icone.ico`
 (Windows, 16 to 256 px), `public/icone.png` (favicon and sidebar) and `electron/icone-mac.png` (macOS: an 824 px body
-on a 1024 px canvas, like other Dock icons), with the same rounded mask as the other Kaolu apps.
+on a 1024 px canvas, like other Dock icons), with the same orb, at the same size, as the other Kaolu apps.
+`--check` tells whether a file departs from the model.
 
 The interface uses the Kaolu design tokens and the Inter typeface, served by the app itself from `public/fonts/`
 (SIL Open Font License 1.1, `public/fonts/OFL.txt`): the page loads nothing from outside.
